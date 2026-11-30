@@ -1,4 +1,4 @@
-# pm25-plant-wue-analysisssss, 
+# pm25-plant-wue-analysis
 # PM2.5 and Plant Water-Use Efficiency Analysis
 Environmental engineering project analyzing PM2.5 sensitivity, plant green-up dates, photosynthetic activity, and water-use efficiency using Python statistical analyses. Computational Methods Final Project Charlotte Waters 
 
