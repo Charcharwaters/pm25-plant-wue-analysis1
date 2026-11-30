@@ -1,0 +1,10 @@
+region	zone	gud_ground_pm25	sif_ground_pm25	gud_ground_temp	sif_ground_temp	gud_ground_precip	sif_ground_precip	gud_ground_rad	sif_ground_rad
+Northeastern China	North	0.18208	-0.03904	-0.82723	0.30757	0.12225	-0.15673	-0.02859	-0.21456
+Inner Mongolia	North	0.02778	-0.15708	-0.40654	0.52381	-0.05862	-0.35968	0.06674	-0.28394
+Northwestern China	North	0.17459	-0.01949	-0.26687	0.21178	0.11296	0.19299	0.17858	0.01704
+Northern China	North	0.10658	-0.34542	-0.51894	0.1722	-0.19717	0.05555	-0.18827	-0.09313
+Central China	South	0.24498	-0.35648	-0.41161	0.09636	0.06812	-0.05971	-0.01391	-0.01251
+Tibetan Plateau	Plateau	0.24648	-0.41082	-0.3258	0.38307	-0.20464	-0.05125	-0.09667	0.01988
+Southeastern China	South	0.06891	-0.26461	-0.50868	0.04211	0.06182	0.00322	-0.05171	-0.11044
+Southern China	South	0.18414	-0.08389	-0.41041	0.03166	0.06674	0.10874	-0.23524	0.06915
+Southwestern China	South	0.16371	-0.0356	-0.28312	0.15007	0.0518	0.08938	-0.10284	-0.1679
